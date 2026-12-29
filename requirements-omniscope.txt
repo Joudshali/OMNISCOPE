@@ -1,0 +1,7 @@
+# OMNISCOPE's own runtime deps (installed by setup.py into .venv310).
+# Engine packages are pinned in engines.lock.json.
+pywebview==6.2.1
+cryptography>=42,<46
+phonenumbers>=8.13,<9
+Pillow>=10,<12
+requests>=2.31,<3

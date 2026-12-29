@@ -1,0 +1,36 @@
+# Local data - never commit
+omniscope.db
+omniscope.db-*
+easy-results/
+appdata/
+*.log
+*.bak-*
+
+# Downloaded engines / runtimes (setup.py fetches them)
+.venv310/
+.venv-tools/
+.venv-harvester/
+python/
+spiderfoot/
+modules/
+correlations/
+theHarvester/
+.theHarvester/
+exiftool/
+subfinder.exe
+wmn-data.json
+sf.py
+sfcli.py
+sflib.py
+sfscan.py
+sfwebui.py
+VERSION
+LICENSE.spiderfoot
+requirements.txt
+_*.zip
+_*.tar.gz
+_sf_extract/
+
+# Python
+__pycache__/
+*.pyc
