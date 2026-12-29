@@ -664,8 +664,8 @@ async function loadGraph(){
 }
 function renderGraph(){
   if(!graphData)return;
-  const tf=$('graphfilter').value, cf=$('graphconf').value;
-  let nodes=graphData.nodes.filter(n=>(!tf||n.type===tf)&&(!cf||String(n.evidence).toLowerCase().includes(cf)||n.type==='clue'));
+  const typeFilter=$('graphfilter').value, cf=$('graphconf').value;
+  let nodes=graphData.nodes.filter(n=>(!typeFilter||n.type===typeFilter)&&(!cf||String(n.evidence).toLowerCase().includes(cf)||n.type==='clue'));
   const ids=new Set(nodes.map(n=>n.id));
   const edges=graphData.edges.filter(e=>ids.has(e.from)&&ids.has(e.to));
   nodes=nodes.slice(0,150);
