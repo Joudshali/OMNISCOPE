@@ -8,6 +8,14 @@ Free, local-first OSINT workspace for checking your own digital footprint and
 authorized investigations of public information. It runs on your PC,
 localhost only, with no account, no paid APIs and no telemetry.
 
+<p align="center">
+  <a href="https://github.com/Joudshali/OMNISCOPE/releases/tag/v1">
+    <img src="docs/cinematic-preview.svg" width="800" alt="OMNISCOPE cinematic launch preview">
+  </a>
+</p>
+
+<p align="center"><em>OMNISCOPE cinematic launch preview — click for the v1 release.</em></p>
+
 ![New Scan](docs/screenshots/new-scan.png)
 
 ## What it does
